@@ -1,4 +1,4 @@
-## Hi, I'm Mikel 👋
+## Hi, I'm Miguel!
 
 Full-Stack, Product-Focused Engineer with a special attention to details. 2+ years shipping web, mobile and AI/ML products end to end with React, Next.js, TypeScript, React Native (Expo), Laravel, Go (Fiber), Nest.js and PostgreSQL.
 
