@@ -2,8 +2,6 @@
 
 Full-Stack, Product-Focused Engineer with a special attention to details. 2+ years shipping web, mobile and AI/ML products end to end with React, Next.js, TypeScript, React Native (Expo), Laravel, Go (Fiber), Nest.js and PostgreSQL.
 
-I like clean interfaces, small commits and code that reads well. Most of what I learn ends up in something I can open in a browser.
-
 ### Stack
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
