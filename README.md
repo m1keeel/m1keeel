@@ -1,4 +1,4 @@
-## Hi, I'm Miguel! <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg"><img src="assets/logo-light.svg" alt="Mikel logo" width="28" valign="middle"></picture>
+## Hi, I'm Miguel <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg"><img src="assets/logo-light.svg" alt="Mikel logo" width="28" valign="middle"></picture> !
 
 Full-Stack, Product-Focused Engineer with a special attention to details. 2+ years shipping web, mobile and AI/ML products end to end with React, Next.js, TypeScript, React Native (Expo), Laravel, Go (Fiber), Nest.js and PostgreSQL.
 
